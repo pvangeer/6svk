@@ -30,16 +30,12 @@ from svk.data import (
     SluicesResearchLines,
 )
 from svk.visualization._layout_configuration import LayoutConfiguration
-from svk.visualization.pages._page import Page
 from svk.visualization.helpers import _calendar_helper as helper
 from svk.visualization.helpers import _color_helper as colorhelper
 from svk.visualization.helpers._measuretext import measure_text
-from svk.visualization.pages._page import Page
-from svk.visualization.pages._time_line_overview_page import TimeLineOverviewPage
-from svk.visualization.pages._sluices_question_details_page import SluicesQuestionDetailsPage
+from svk.visualization.pages import Page, SluicesLegendPage, SluicesQuestionDetailsPage, TimeLineOverviewPage
 from svk.visualization.elements import Cluster, ClusterColumn, Column, Group, IdElement, QuestionSummaryElement
 from svk.visualization.documents._document import Document
-from svk.visualization.pages._sluices_legend_page import SluicesLegendPage
 
 
 def _get_research_line_title(translator: Translator, research_line: ResearchLine | None) -> str:

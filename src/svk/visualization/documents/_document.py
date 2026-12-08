@@ -27,8 +27,7 @@ from svk.io import svg_to_pdf, merge_pdf_files, add_links
 from svk.visualization.helpers import _calendar_helper as helper
 from svk.visualization.helpers import _color_helper as colorhelper
 from svk.visualization._layout_configuration import LayoutConfiguration
-from svk.visualization.pages._question_details_page import QuestionDetailsPage
-from svk.visualization.pages._page import Page
+from svk.visualization.pages import Page, QuestionDetailsPage
 from svk.visualization.elements import Column
 
 INVALID_CHARS = '<>:"/\\|?*. '

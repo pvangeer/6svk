@@ -18,9 +18,8 @@ All names, logos, and references to "Deltares" are registered trademarks of Stic
 Deltares and remain full property of Stichting Deltares at all times. All rights reserved.
 """
 from svk.data import StormSurgeBarrier, Grid, IconProvider
-from svk.visualization.pages._lifetime_analysis_page import LifeTimeAnalysisPage
 from svk.visualization.documents._document import Document
-from svk.visualization.pages._page import Page
+from svk.visualization.pages import LifeTimeAnalysisPage, Page
 
 
 class LifeTimeAnalysDocument(Document):

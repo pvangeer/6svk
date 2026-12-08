@@ -21,10 +21,9 @@ Deltares and remain full property of Stichting Deltares at all times. All rights
 from collections import defaultdict
 from typing import cast
 from svk.data import ImpactPathwayResearchQuestion, TimeFrame, ResearchLine, ImpactCategory, Translator, IconProvider, Color, KnownColors
-from svk.visualization.pages._page import Page
 from svk.visualization.helpers._measuretext import measure_text
 from svk.visualization.helpers import _color_helper as colorhelper
-from svk.visualization.pages._time_line_overview_page import TimeLineOverviewPage
+from svk.visualization.pages import Page, TimeLineOverviewPage
 from svk.visualization.elements import (
     Cluster,
     ClusterColumn,

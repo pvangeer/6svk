@@ -37,10 +37,12 @@ from svk.visualization.helpers import _calendar_helper as helper
 from svk.visualization.helpers import _color_helper as colorhelper
 from svk.visualization.elements import Cluster, ClusterColumn, Column, Group, IdElement, QuestionSummaryElement
 from svk.visualization.documents._document import ResearchQuestionsDocument
-from svk.visualization.pages._page import Page
-from svk.visualization.pages._time_line_overview_page import TimeLineOverviewPage
-from svk.visualization.pages._lifetime_analysis_page import LifeTimeAnalysisPage
-from svk.visualization.pages._ssb_legend_page import StormSurgeBarrierLegendPage
+from svk.visualization.pages import (
+    LifeTimeAnalysisPage,
+    Page,
+    StormSurgeBarrierLegendPage,
+    TimeLineOverviewPage,
+)
 
 
 def _get_research_line_title(translator: Translator, research_line: ResearchLine | None) -> str:
