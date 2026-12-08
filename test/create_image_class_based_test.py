@@ -19,7 +19,8 @@ Deltares and remain full property of Stichting Deltares at all times. All rights
 """
 
 from svk.data import KnownColors
-from svk.visualization import LayoutConfiguration, QuestionSummaryElement, Group, Column, Cluster, ClusterColumn
+from svk.visualization import LayoutConfiguration
+from svk.visualization.elements import QuestionSummaryElement, Group, Column, Cluster, ClusterColumn
 from svk.visualization.pages import TimeLineOverviewPage
 from svk.data import (
     TimeFrame,
