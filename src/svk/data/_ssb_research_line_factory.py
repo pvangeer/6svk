@@ -26,6 +26,8 @@ from svk.data._ssb_research_lines import StormSurgeBarrierResearchLines
 class StormSurgeBarrierResearchLineFactory(BaseModel):
     @staticmethod
     def get_ssb_research_line_from_int(number: int) -> StormSurgeBarrierResearchLines:
+        """Returns the StormSurgeBarrierResearchLines enum value associated to a particular research line number."""
+
         match number:
             case 1:
                 return StormSurgeBarrierResearchLines.ConstructiveAspects

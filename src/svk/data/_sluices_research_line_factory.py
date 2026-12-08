@@ -26,6 +26,8 @@ from svk.data._sluices_research_lines import SluicesResearchLines
 class SluicesResearchLineFactory(BaseModel):
     @staticmethod
     def get_sp_research_line_from_str(title: str) -> SluicesResearchLines:
+        """Returns the SluicesResearchLines enum value associated to a particular research line title."""
+
         match title:
             case "Technische levensduur - civiele delen":
                 return SluicesResearchLines.TechnicalLifeTimeCivilParts
@@ -56,6 +58,7 @@ class SluicesResearchLineFactory(BaseModel):
 
     @staticmethod
     def get_sp_research_line_from_int(number: int) -> SluicesResearchLines:
+        """Returns the SluicesResearchLines enum value associated to a particular research line number."""
         match number:
             case 1:
                 return SluicesResearchLines.TechnicalLifeTimeCivilParts

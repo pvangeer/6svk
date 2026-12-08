@@ -22,6 +22,8 @@ from pydantic import BaseModel
 
 
 class LinksRegister(BaseModel):
+    """This class is used to register links and link targets in the 6svk toolbox. It contains a dictionary of links, a dictionary of link targets, and a dictionary of page sizes. This information can be used to manually add links after generation of pdf pages."""
+
     links: dict[str, list[tuple[int, float, float, float, float]]] = {}
     """id, list[tuple[page_number, x, y, w, h]]"""
     link_targets: dict[str, tuple[int, float, float]] = {}

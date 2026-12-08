@@ -23,10 +23,15 @@ from svk.data._label import Label
 
 
 class ResearchLine(BaseModel):
+    """A research line is a specific area of research. It is identified by a number and a title, and is part of a cluster of research lines. The title is a Label object that contains both Dutch and English versions of the title. The cluster is an integer that groups related research lines together."""
+
     model_config = ConfigDict(frozen=True)
     number: int
+    """Number of the research line. This is a unique identifier for the research line."""
     title: Label
+    """Title of the research line. This is a Label object that contains both Dutch and English versions of the title."""
     cluster: int
+    """Cluster of the research line. This is an integer that groups related research lines together."""
 
     @property
     def id(self) -> str:

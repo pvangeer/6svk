@@ -22,6 +22,8 @@ from enum import Enum
 
 
 class Label(Enum):
+    """This class contains all labels used in the 6svk toolbox. Each label has a Dutch and an English version to make translation easier."""
+
     TFNotRelevant = ("Niet relevant", "Not relevant")
     TFNow = ("Nu", "Now")
     TFNearFuture = ("Nabije toekomst", "Near future")
