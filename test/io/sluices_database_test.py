@@ -17,7 +17,7 @@ program; if not, see <https://www.gnu.org/licenses/>.
 All names, logos, and references to "Deltares" are registered trademarks of Stichting
 Deltares and remain full property of Stichting Deltares at all times. All rights reserved.
 """
-from svk.io._sluicesdatabase import SluicesKnowledgeAgendaDatabase
+from svk.io import SluicesKnowledgeAgendaDatabase
 from svk.data import Priority, TimeFrame
 from test.paths import test_data_dir
 

@@ -22,7 +22,7 @@ import svgwrite
 from svk.data import LinksRegister, Translator
 from svk.io import RendererServer
 from svk.visualization import LayoutConfiguration
-from svk.visualization.elements._text_element import TextElement
+from svk.visualization.elements import TextElement
 
 
 def test_text_element_uses_layout_font_family(monkeypatch):
