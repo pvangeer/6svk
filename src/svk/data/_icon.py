@@ -18,24 +18,15 @@ All names, logos, and references to "Deltares" are registered trademarks of Stic
 Deltares and remain full property of Stichting Deltares at all times. All rights reserved.
 """
 from pydantic import BaseModel
-from enum import Enum
 from svk.data._color import Color
 from svk.data._known_colors import KnownColors
 
 
-class IconElementType(Enum):
-    Path = 0
-    Rect = 1
-    Circle = 2
-
-
 class IconElement(BaseModel):
-    type: IconElementType
+    pass
 
 
 class PathIconElement(IconElement):
-    type: IconElementType = IconElementType.Path
-
     d: str
     """The path definition (definition of strokes)"""
     fill: Color = KnownColors.NoneColor
@@ -53,8 +44,6 @@ class PathIconElement(IconElement):
 
 
 class RectIconElement(IconElement):
-    type: IconElementType = IconElementType.Rect
-
     x: float
     """x-position of the Rect"""
     y: float
@@ -76,8 +65,6 @@ class RectIconElement(IconElement):
 
 
 class CircleIconElement(IconElement):
-    type: IconElementType = IconElementType.Circle
-
     cx: float
     """x-position of the centre of the circle"""
     cy: float
@@ -104,6 +91,6 @@ class ClipPath(BaseModel):
 
 class Icon(BaseModel):
     id: str
-    elements: tuple[IconElement, ...]
+    elements: tuple[PathIconElement | RectIconElement | CircleIconElement, ...]
     clip_path: ClipPath | None = None
     margin: float = 0

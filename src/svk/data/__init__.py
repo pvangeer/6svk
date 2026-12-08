@@ -18,26 +18,27 @@ All names, logos, and references to "Deltares" are registered trademarks of Stic
 Deltares and remain full property of Stichting Deltares at all times. All rights reserved.
 """
 
+from ._color import Color
+from ._driver import Driver
+from ._function import Function
+from ._grid import Grid, GridCell, GridHeader
+from ._icon import Icon, PathIconElement, RectIconElement, CircleIconElement, IconElement, ClipPath
+from ._impactcategory import ImpactCategory
+from ._known_colors import KnownColors
+from ._label import Label
+from ._linksregister import LinksRegister
+from ._priority import Priority
+from ._research_line import ResearchLine
 from ._research_question import ResearchQuestion
+from ._sluices_research_line_factory import SluicesResearchLineFactory
+from ._sluices_research_lines import SluicesResearchLines
+from ._sluices_research_question import SluicesResearchQuestion
+from ._ssb_research_line_factory import StormSurgeBarrierResearchLineFactory
+from ._ssb_research_lines import StormSurgeBarrierResearchLines
 from ._ssb_research_question import StormSurgeBarrierResearchQuestion
 from ._ssbd_research_question import ImpactPathwayResearchQuestion
-from ._sluices_research_question import SluicesResearchQuestion
-from ._sluices_research_line_factory import SluicesResearchLineFactory
-from ._research_line import ResearchLine
-from ._ssb_research_lines import StormSurgeBarrierResearchLines
-from ._ssb_research_line_factory import StormSurgeBarrierResearchLineFactory
-from ._timeframe import TimeFrame
-from ._priority import Priority
 from ._stormsurgebarrier import StormSurgeBarrier
-from ._linksregister import LinksRegister
-from ._impactcategory import ImpactCategory
-from ._label import Label
+from ._timeframe import TimeFrame
 from ._translator import Translator
-from ._function import Function
-from ._driver import Driver
-from ._color import Color
-from ._known_colors import KnownColors
-from ._grid import Grid, GridCell, GridHeader
-from ._icon import Icon, PathIconElement, RectIconElement, CircleIconElement, IconElementType, IconElement, ClipPath
+
 from .helpers._icon_provider import IconProvider
-from ._sluices_research_lines import SluicesResearchLines

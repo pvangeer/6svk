@@ -19,7 +19,13 @@ Deltares and remain full property of Stichting Deltares at all times. All rights
 """
 
 from svgwrite import Drawing
-from svk.data import IconProvider
+from svk.data import (
+    CircleIconElement,
+    Icon,
+    IconProvider,
+    PathIconElement,
+    RectIconElement,
+)
 from svk.visualization.helpers import draw_scaled_icon
 from svk.io import svg_to_pdf
 from test.paths import test_output_dir
@@ -35,3 +41,20 @@ def test_draw_icon():
     draw_scaled_icon(dwg, icon=IconProvider.create_hollandse_ijssel_barrier_icon(), insert=(80, 80), size=(16, 16))
     draw_scaled_icon(dwg, icon=IconProvider.create_rws_sluice_icon(), insert=(10, 40), size=(20, 20))
     svg_to_pdf(dwg, test_output_dir / "icon.pdf")
+
+
+def test_icon_element_round_trip_preserves_subclasses():
+    icon = Icon(
+        id="round-trip",
+        elements=(
+            PathIconElement(d="M0 0"),
+            RectIconElement(x=1, y=2, width=3, height=4),
+            CircleIconElement(cx=5, cy=6, r=7),
+        ),
+    )
+
+    restored = Icon.model_validate(icon.model_dump())
+
+    assert isinstance(restored.elements[0], PathIconElement)
+    assert isinstance(restored.elements[1], RectIconElement)
+    assert isinstance(restored.elements[2], CircleIconElement)
