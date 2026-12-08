@@ -17,9 +17,10 @@ program; if not, see <https://www.gnu.org/licenses/>.
 All names, logos, and references to "Deltares" are registered trademarks of Stichting
 Deltares and remain full property of Stichting Deltares at all times. All rights reserved.
 """
+
 from svk.data import StormSurgeBarrier, Grid, IconProvider
-from svk.visualization.documents._document import Document
 from svk.visualization.pages import LifeTimeAnalysisPage, Page
+from svk.visualization.documents._document import Document
 
 
 class LifeTimeAnalysDocument(Document):
