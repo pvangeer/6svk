@@ -22,7 +22,7 @@ from pydantic import PrivateAttr
 
 from svk.data import KnownColors
 from svk.visualization.pages._page import Page
-from svk.visualization.elements.legend._sluices_legend_element import SluicesLegendElement
+from svk.visualization.elements import SluicesLegendElement
 
 
 class SluicesLegendPage(Page):

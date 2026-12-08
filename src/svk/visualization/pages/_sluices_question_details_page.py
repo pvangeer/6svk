@@ -20,7 +20,7 @@ Deltares and remain full property of Stichting Deltares at all times. All rights
 
 from svk.data import SluicesResearchQuestion, KnownColors
 from svk.visualization.helpers import _color_helper as colorhelper
-from svk.visualization.elements.panheel._sluices_question_details_element import SluicesQuestionDetailsElement
+from svk.visualization.elements import SluicesQuestionDetailsElement
 from svk.visualization.pages._page import Page
 from pydantic import PrivateAttr
 from svgwrite import Drawing

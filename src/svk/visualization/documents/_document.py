@@ -29,7 +29,7 @@ from svk.visualization.helpers import _color_helper as colorhelper
 from svk.visualization._layout_configuration import LayoutConfiguration
 from svk.visualization.pages._question_details_page import QuestionDetailsPage
 from svk.visualization.pages._page import Page
-from svk.visualization.elements._column import Column
+from svk.visualization.elements import Column
 
 INVALID_CHARS = '<>:"/\\|?*. '
 translation = str.maketrans({c: "_" for c in INVALID_CHARS})

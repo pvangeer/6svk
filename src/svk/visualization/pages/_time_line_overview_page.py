@@ -19,8 +19,7 @@ Deltares and remain full property of Stichting Deltares at all times. All rights
 """
 
 from pydantic import ConfigDict
-from svk.visualization.elements._column import Column
-from svk.visualization.elements._cluster import Cluster
+from svk.visualization.elements import Cluster, Column
 from svk.visualization.pages._page import Page
 from svgwrite import Drawing
 

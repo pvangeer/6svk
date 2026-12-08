@@ -20,8 +20,9 @@ Deltares and remain full property of Stichting Deltares at all times. All rights
 from svgwrite import Drawing
 from pydantic import PrivateAttr
 
+from svk.data import Grid
 from svk.visualization.pages._page import Page
-from svk.visualization.elements._grid_element import GridElement, Grid
+from svk.visualization.elements import GridElement
 
 
 class LifeTimeAnalysisPage(Page):

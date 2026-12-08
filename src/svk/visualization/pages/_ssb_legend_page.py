@@ -22,7 +22,7 @@ from pydantic import PrivateAttr
 
 from svk.data import KnownColors
 from svk.visualization.pages._page import Page
-from svk.visualization.elements.legend._ssb_legend_element import StormSurgeBarrierLegendElement
+from svk.visualization.elements import StormSurgeBarrierLegendElement
 
 
 class StormSurgeBarrierLegendPage(Page):

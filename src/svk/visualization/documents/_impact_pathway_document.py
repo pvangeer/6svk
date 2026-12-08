@@ -25,12 +25,15 @@ from svk.visualization.pages._page import Page
 from svk.visualization.helpers._measuretext import measure_text
 from svk.visualization.helpers import _color_helper as colorhelper
 from svk.visualization.pages._time_line_overview_page import TimeLineOverviewPage
-from svk.visualization.elements._column import Column
-from svk.visualization.elements._group import Group
-from svk.visualization.elements._wrapped_text_element import WrappedTextElement
-from svk.visualization.elements._cluster import Cluster, ClusterColumn
-from svk.visualization.elements._question_summary_element import QuestionSummaryElement
-from svk.visualization.elements._id_element import IdElement
+from svk.visualization.elements import (
+    Cluster,
+    ClusterColumn,
+    Column,
+    Group,
+    IdElement,
+    QuestionSummaryElement,
+    WrappedTextElement,
+)
 from svk.visualization.documents._document import ResearchQuestionsDocument
 from datetime import date
 

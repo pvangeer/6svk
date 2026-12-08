@@ -37,11 +37,7 @@ from svk.visualization.helpers._measuretext import measure_text
 from svk.visualization.pages._page import Page
 from svk.visualization.pages._time_line_overview_page import TimeLineOverviewPage
 from svk.visualization.pages._sluices_question_details_page import SluicesQuestionDetailsPage
-from svk.visualization.elements._column import Column
-from svk.visualization.elements._group import Group
-from svk.visualization.elements._cluster import Cluster, ClusterColumn
-from svk.visualization.elements._question_summary_element import QuestionSummaryElement
-from svk.visualization.elements._id_element import IdElement
+from svk.visualization.elements import Cluster, ClusterColumn, Column, Group, IdElement, QuestionSummaryElement
 from svk.visualization.documents._document import Document
 from svk.visualization.pages._sluices_legend_page import SluicesLegendPage
 

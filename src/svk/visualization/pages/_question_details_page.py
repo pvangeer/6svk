@@ -20,7 +20,7 @@ Deltares and remain full property of Stichting Deltares at all times. All rights
 
 from pydantic import PrivateAttr
 from svk.data import StormSurgeBarrierResearchQuestion, KnownColors
-from svk.visualization.elements._question_details_element import QuestionDetailsElement
+from svk.visualization.elements import QuestionDetailsElement
 from svk.visualization.pages._page import Page
 from svk.visualization.helpers import _color_helper as colorhelper
 from svgwrite import Drawing

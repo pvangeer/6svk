@@ -25,8 +25,7 @@ from pydantic import ConfigDict, PrivateAttr
 from svgwrite import Drawing
 from svk.data import Icon, KnownColors, Label
 from svk.visualization._visual_component import VisualComponent
-from svk.visualization.elements._disclaimer_element import DisclaimerElement
-from svk.visualization.elements._legend_reference_element import LegendReferenceElement
+from svk.visualization.elements import DisclaimerElement, LegendReferenceElement
 from svk.visualization.helpers._draw_disclaimer import draw_disclaimer, get_disclaimer_width
 from svk.visualization.helpers._draw_scaled_icon import draw_scaled_icon
 from svk.visualization.helpers._draw_callout import draw_callout
