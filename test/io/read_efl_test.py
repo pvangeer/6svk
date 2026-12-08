@@ -18,7 +18,8 @@ All names, logos, and references to "Deltares" are registered trademarks of Stic
 Deltares and remain full property of Stichting Deltares at all times. All rights reserved.
 """
 from svk.io import EndOfLifeDatabase, svg_to_pdf
-from svk.visualization import LifeTimeAnalysisPage, LayoutConfiguration
+from svk.visualization import LayoutConfiguration
+from svk.visualization.pages import LifeTimeAnalysisPage
 from svk.data import IconProvider, LinksRegister, Translator
 from test.paths import test_data_dir, test_output_dir
 

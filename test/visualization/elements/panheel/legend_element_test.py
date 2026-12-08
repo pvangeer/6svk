@@ -18,7 +18,8 @@ All names, logos, and references to "Deltares" are registered trademarks of Stic
 Deltares and remain full property of Stichting Deltares at all times. All rights reserved.
 """
 
-from svk.visualization import LayoutConfiguration, SluicesLegendPage, StormSurgeBarrierLegendPage
+from svk.visualization import LayoutConfiguration
+from svk.visualization.pages import SluicesLegendPage, StormSurgeBarrierLegendPage
 from svk.data import LinksRegister, Translator
 from svk.io import svg_to_pdf
 from test.paths import test_output_dir
