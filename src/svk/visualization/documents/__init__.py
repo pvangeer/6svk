@@ -17,3 +17,9 @@ program; if not, see <https://www.gnu.org/licenses/>.
 All names, logos, and references to "Deltares" are registered trademarks of Stichting
 Deltares and remain full property of Stichting Deltares at all times. All rights reserved.
 """
+
+from ._impact_pathway_document import ImpactPathwayDocument
+from ._research_agenda_document import ResearchAgendaDocument
+from ._lifetime_analysis_document import LifeTimeAnalysDocument
+from ._sluices_document import SluicesDocument
+from ._document import CustomPagesDocument, ResearchQuestionsDocument

@@ -22,7 +22,7 @@ import pytest
 from test.paths import ph_base_dir, test_output_dir
 from datetime import datetime
 from pathlib import Path
-from svk.visualization import SluicesDocument
+from svk.visualization.documents import SluicesDocument
 from test.utils.database_reader import read_ph_database
 
 

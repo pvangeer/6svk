@@ -22,7 +22,7 @@ import pytest
 from datetime import datetime
 from pathlib import Path
 from svk.data import StormSurgeBarrier, Translator
-from svk.visualization import ResearchAgendaDocument
+from svk.visualization.documents import ResearchAgendaDocument
 
 from test.utils.database_reader import (
     read_ssb_pathway_database,

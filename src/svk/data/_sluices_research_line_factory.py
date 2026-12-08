@@ -59,6 +59,7 @@ class SluicesResearchLineFactory(BaseModel):
     @staticmethod
     def get_sp_research_line_from_int(number: int) -> SluicesResearchLines:
         """Returns the SluicesResearchLines enum value associated to a particular research line number."""
+
         match number:
             case 1:
                 return SluicesResearchLines.TechnicalLifeTimeCivilParts

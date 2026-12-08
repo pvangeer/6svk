@@ -64,6 +64,7 @@ class ResearchQuestion(ABC, BaseModel):
     @model_validator(mode="after")
     def check_research_line(self) -> ResearchQuestion:
         """Checks if the research line is None when the time frame is not relevant or unknown. If the time frame is not relevant or unknown, the research line can be None. Otherwise, the research line must be specified."""
+
         if self.time_frame not in (TimeFrame.NotRelevant, TimeFrame.Unknown) and self.research_line is None:
             raise ValueError("Research line can only be unknown in case the time frame is either not relevant or unknown.")
         return self

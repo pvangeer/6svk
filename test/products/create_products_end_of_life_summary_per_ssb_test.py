@@ -22,7 +22,7 @@ import pytest
 from datetime import datetime
 from pathlib import Path
 from svk.data import StormSurgeBarrier, Translator
-from svk.visualization import LifeTimeAnalysDocument
+from svk.visualization.documents import LifeTimeAnalysDocument
 
 from test.utils.database_reader import read_end_of_life_database, get_database_dir
 from test.paths import test_output_dir

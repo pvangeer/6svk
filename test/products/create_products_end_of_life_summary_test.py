@@ -22,7 +22,8 @@ import pytest
 from datetime import datetime
 from pathlib import Path
 from svk.data import StormSurgeBarrier, IconProvider
-from svk.visualization import CustomPagesDocument, LifeTimeAnalysisPage
+from svk.visualization.documents import CustomPagesDocument
+from svk.visualization import LifeTimeAnalysisPage
 
 from test.utils.database_reader import read_end_of_life_database
 from test.paths import allsvk_dir, test_output_dir

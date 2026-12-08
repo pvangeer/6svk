@@ -21,7 +21,7 @@ Deltares and remain full property of Stichting Deltares at all times. All rights
 import pytest
 from datetime import datetime
 from pathlib import Path
-from svk.visualization import ImpactPathwayDocument
+from svk.visualization.documents import ImpactPathwayDocument
 from test.utils.database_reader import read_ssb_pathway_database
 from test.paths import ssb_dir, test_output_dir
 
